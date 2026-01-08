@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link rel="stylesheet" href="./assets/jquery/dataTables.dataTables.css">
+        <link rel="stylesheet" href="./assets/css/style.css">
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+            crossorigin="anonymous">
+
+    </head>
+    <body>
+        <div class="tableContainer">
+
+            <table id="dataTable" class="display table table-striped">
+                <thead>
+                    <tr>
+                        <th>SNO</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                        <th>City</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Ahmed Raza</td>
+                        <td>ahmed.r@gmail.com</td>
+                        <td>+92 321 1234567</td>
+                        <td>Karachi</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Fatima Bibi</td>
+                        <td>fatima.b99@yahoo.com</td>
+                        <td>+92 300 9876543</td>
+                        <td>Lahore</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Usama Khan</td>
+                        <td>u.khan@hotmail.com</td>
+                        <td>+92 333 4455667</td>
+                        <td>Islamabad</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Sana Mir</td>
+                        <td>sana.mir@outlook.com</td>
+                        <td>+92 345 1122334</td>
+                        <td>Rawalpindi</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Bilal Sheikh</td>
+                        <td>bilal.sh@gmail.com</td>
+                        <td>+92 312 5566778</td>
+                        <td>Faisalabad</td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Hina Altaf</td>
+                        <td>hina.a@live.com</td>
+                        <td>+92 301 9988776</td>
+                        <td>Multan</td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>Kamran Akmal</td>
+                        <td>kamran.ak@yahoo.com</td>
+                        <td>+92 322 4433221</td>
+                        <td>Peshawar</td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>Nadia Hussain</td>
+                        <td>nadia.h@gmail.com</td>
+                        <td>+92 315 6677889</td>
+                        <td>Quetta</td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td>Farhan Ali</td>
+                        <td>farhan.ali@hotmail.com</td>
+                        <td>+92 334 5544332</td>
+                        <td>Sialkot</td>
+                    </tr>
+                    <tr>
+                        <td>10</td>
+                        <td>Ayesha Omar</td>
+                        <td>ayesha.o@outlook.com</td>
+                        <td>+92 302 1122998</td>
+                        <td>Gujranwala</td>
+                    </tr>
+                    <tr>
+                        <td>11</td>
+                        <td>Saad Rafique</td>
+                        <td>saad.raf@gmail.com</td>
+                        <td>+92 313 7788990</td>
+                        <td>Hyderabad</td>
+                    </tr>
+                    <tr>
+                        <td>12</td>
+                        <td>Rabia Anum</td>
+                        <td>rabia.anum@yahoo.com</td>
+                        <td>+92 323 6655443</td>
+                        <td>Bahawalpur</td>
+                    </tr>
+                    <tr>
+                        <td>13</td>
+                        <td>M. Rizwan</td>
+                        <td>m.rizwan@live.com</td>
+                        <td>+92 346 2233445</td>
+                        <td>Sargodha</td>
+                    </tr>
+                    <tr>
+                        <td>14</td>
+                        <td>Zainab Abbas</td>
+                        <td>zainab.a@gmail.com</td>
+                        <td>+92 303 9988112</td>
+                        <td>Abbottabad</td>
+                    </tr>
+                    <tr>
+                        <td>15</td>
+                        <td>Hamza Ali</td>
+                        <td>hamza.ali@hotmail.com</td>
+                        <td>+92 331 4455223</td>
+                        <td>Mardan</td>
+                    </tr>
+                    <tr>
+                        <td>16</td>
+                        <td>Maria Wasti</td>
+                        <td>maria.w@outlook.com</td>
+                        <td>+92 311 7766554</td>
+                        <td>Rahim Yar Khan</td>
+                    </tr>
+                    <tr>
+                        <td>17</td>
+                        <td>Omer Sharif</td>
+                        <td>omer.s@gmail.com</td>
+                        <td>+92 324 8899001</td>
+                        <td>Karachi</td>
+                    </tr>
+                    <tr>
+                        <td>18</td>
+                        <td>Sadia Imam</td>
+                        <td>sadia.i@yahoo.com</td>
+                        <td>+92 305 3322114</td>
+                        <td>Lahore</td>
+                    </tr>
+                    <tr>
+                        <td>19</td>
+                        <td>Taimoor Khan</td>
+                        <td>taimoor.k@live.com</td>
+                        <td>+92 332 5566443</td>
+                        <td>Jhelum</td>
+                    </tr>
+                    <tr>
+                        <td>20</td>
+                        <td>Zoya Malik</td>
+                        <td>zoya.malik@gmail.com</td>
+                        <td>+92 316 9900112</td>
+                        <td>Sukkur</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <script src="./assets/jquery/jquery-3.7.1.min.js"></script>
+        <script
+            src="./assets/jquery/dataTables.js"></script>
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+            crossorigin="anonymous"></script>
+
+        <script>
+                $(document).ready(function(){
+                    $("#dataTable").DataTable();
+                })
+            </script>
+    </body>
+</html>
